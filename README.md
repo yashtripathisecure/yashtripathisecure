@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Your Name
+# 👋 Hi, I'm Yash Tripathi
 
 ## 🤖 Aspiring AI/ML Engineer
 
@@ -47,8 +47,8 @@ Currently learning Python and building AI/ML projects.
 
 ### 📫 Connect With Me
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: https://linkedin.com/in/yourusername
+- GitHub: https://github.com/yashtripathisecure
+- LinkedIn: https://linkedin.com/in/yashtripathi997
 
 ---
 
